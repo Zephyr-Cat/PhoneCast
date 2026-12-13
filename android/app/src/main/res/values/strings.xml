@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneCast</string>
+    <string name="notification_channel_name">屏幕共享服务</string>
+    <string name="notification_channel_description">保持 PhoneCast 屏幕推流在前台稳定运行</string>
+</resources>

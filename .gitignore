@@ -1,0 +1,17 @@
+/dist/
+*.jks
+*.keystore
+*.secret
+*.key
+*.pem
+*.apk
+*.aab
+.env
+.env.*
+!.env.example
+node_modules/
+.gradle/
+.kotlin/
+.idea/
+local.properties
+build/
