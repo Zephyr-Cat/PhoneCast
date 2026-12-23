@@ -2,7 +2,7 @@
 
 # PhoneCast · 基于 WebRTC 的低延迟跨设备投屏工具
 
-[![License: MPL-2.0](https://img.shields.io/badge/License-MPL--2.0-blue.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![Architecture](https://img.shields.io/badge/Arch-arm64--v8a-informational.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![WebRTC](https://img.shields.io/badge/Protocol-WebRTC-007ACC.svg)](#网络架构)
