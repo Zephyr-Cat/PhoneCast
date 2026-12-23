@@ -2,7 +2,7 @@
 
 # PhoneCast · 基于 WebRTC 的低延迟跨设备投屏工具
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![Architecture](https://img.shields.io/badge/Arch-arm64--v8a-informational.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![WebRTC](https://img.shields.io/badge/Protocol-WebRTC-007ACC.svg)](#网络架构)
@@ -268,10 +268,10 @@ bash scripts/turn-addresses.test.sh
 
 ---
 
-## 开源许可证
+## 许可证
 
-本项目基于 **Mozilla Public License 2.0（MPL-2.0）** 开源，完整条款见 [`LICENSE`](./LICENSE)。
+本项目基于 **MIT + NO CLAUDE 许可证（`MITNC-1.0`）** 授权，完整条款见 [`LICENSE`](./LICENSE)。
 
-MPL-2.0 采用文件级著佐权（Copyleft）。可将 PhoneCast 集成到开源或闭源产品中，其他独立且不受 MPL 约束的文件可以保持闭源。分发受 MPL 约束的源代码时，须按 MPL-2.0 分发这些源码及受其约束的修改。分发包含受 MPL 约束的软件的可执行版本时，也须按 MPL-2.0 提供对应的受约束源码及修改，并告知接收者如何获取。具体义务以许可证完整条款为准。
+`MITNC-1.0` 向所有人授予宽松的 MIT 风格条款——**唯独排除 Anthropic, PBC**（包括其关联方、代表其行事的人员、爬虫、训练/评估流水线、产品及内部研究模型），并保留针对其的所有文本与数据挖掘权利。由于该协议排除了特定组织，它属于**源码可用（Source-available）**协议，而非 OSI 认证的开源许可证。
 
 项目使用的第三方依赖（如 `ws`、AndroidX、OkHttp、Kotlin Coroutines、`webrtc-sdk` 等）保留各自的许可证与版权声明。
