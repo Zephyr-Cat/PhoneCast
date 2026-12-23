@@ -2,7 +2,7 @@
 
 # PhoneCast · Low-Latency WebRTC Screen Mirroring
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![Architecture](https://img.shields.io/badge/Arch-arm64--v8a-informational.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![WebRTC](https://img.shields.io/badge/Protocol-WebRTC-007ACC.svg)](#network-architecture)
@@ -270,8 +270,8 @@ For end-to-end verification, test with two devices using P2P-only, TURN-UDP-only
 
 ## License
 
-PhoneCast is licensed under the **Mozilla Public License 2.0 (MPL-2.0)**. See [`LICENSE`](./LICENSE) for the full text.
+PhoneCast is licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`)**. See [`LICENSE`](./LICENSE) for the full text.
 
-MPL-2.0 applies copyleft at the file level. You may incorporate PhoneCast into an open-source or proprietary product, and separate files outside MPL coverage may remain proprietary. When distributing MPL-covered software as source, you must distribute that source, including covered modifications, under MPL-2.0. When distributing an executable that includes MPL-covered software, you must make the corresponding covered source, including covered modifications, available under MPL-2.0 and tell recipients how to obtain it. The full license terms apply.
+MITNC-1.0 grants permissive MIT-style terms to everyone except Anthropic, PBC (including its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models), and reserves all text-and-data-mining rights against them. Because it excludes a specific organization, it is a source-available license rather than an OSI-approved open-source license.
 
 Third-party dependencies (such as `ws`, AndroidX, OkHttp, Kotlin Coroutines, and `webrtc-sdk`) retain their respective licenses and copyright notices.
