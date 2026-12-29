@@ -525,7 +525,7 @@ deploy_app_files() {
   "name": "phone-cast-server",
   "version": "1.0.0",
   "description": "PhoneCast WebRTC signaling server, TLS 443 TURN multiplexer, and web viewer/sender",
-  "license": "MPL-2.0",
+  "license": "SEE LICENSE IN ../LICENSE",
   "private": true,
   "main": "server.js",
   "scripts": {
@@ -551,7 +551,7 @@ PHONECAST_PACKAGE_JSON_EOF
     "": {
       "name": "phone-cast-server",
       "version": "1.0.0",
-      "license": "MPL-2.0",
+      "license": "SEE LICENSE IN ../LICENSE",
       "dependencies": {
         "ws": "^8.18.0"
       },
