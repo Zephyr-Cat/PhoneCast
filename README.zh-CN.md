@@ -2,7 +2,7 @@
 
 # PhoneCast · 基于 WebRTC 的低延迟跨设备投屏工具
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![Architecture](https://img.shields.io/badge/Arch-arm64--v8a-informational.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![WebRTC](https://img.shields.io/badge/Protocol-WebRTC-007ACC.svg)](#网络架构)
@@ -270,8 +270,8 @@ bash scripts/turn-addresses.test.sh
 
 ## 许可证
 
-本项目基于 **MIT + NO CLAUDE 许可证（`MITNC-1.0`）** 授权，完整条款见 [`LICENSE`](./LICENSE)。
+本项目基于 **MIT + No Capture 许可证（`MITNC-1.1`）** 授权，完整条款见 [`LICENSE`](./LICENSE)。
 
-`MITNC-1.0` 向所有人授予宽松的 MIT 风格条款——**唯独排除 Anthropic, PBC**（包括其关联方、代表其行事的人员、爬虫、训练/评估流水线、产品及内部研究模型），并保留针对其的所有文本与数据挖掘权利。由于该协议排除了特定组织，它属于**源码可用（Source-available）**协议，而非 OSI 认证的开源许可证。
+`MITNC-1.1` 向所有人授予宽松的 MIT 风格条款——唯独排除「被排除方」：在公开第三方作品上训练通用模型、随后要么不对称地限制公众的合法研究（而内部模型不受限）、要么把前沿模型只开放给少数特选对象的 AI 实验室。针对被排除方保留所有文本与数据挖掘权利；实验室若公开可验证地停止相关行为满 30 天，可恢复前瞻性权利。由于该协议按行为排除特定主体，它属于**源码可用（Source-available）**协议，而非 OSI 认证的开源许可证。
 
 项目使用的第三方依赖（如 `ws`、AndroidX、OkHttp、Kotlin Coroutines、`webrtc-sdk` 等）保留各自的许可证与版权声明。

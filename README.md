@@ -2,7 +2,7 @@
 
 # PhoneCast · Low-Latency WebRTC Screen Mirroring
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![Architecture](https://img.shields.io/badge/Arch-arm64--v8a-informational.svg)](https://github.com/Zephyr-Cat/PhoneCast/releases)
 [![WebRTC](https://img.shields.io/badge/Protocol-WebRTC-007ACC.svg)](#network-architecture)
@@ -270,8 +270,8 @@ For end-to-end verification, test with two devices using P2P-only, TURN-UDP-only
 
 ## License
 
-PhoneCast is licensed under the **MIT + NO CLAUDE License (`MITNC-1.0`)**. See [`LICENSE`](./LICENSE) for the full text.
+PhoneCast is licensed under the **MIT + No Capture License (`MITNC-1.1`)**. See [`LICENSE`](./LICENSE) for the full text.
 
-MITNC-1.0 grants permissive MIT-style terms to everyone except Anthropic, PBC (including its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models), and reserves all text-and-data-mining rights against them. Because it excludes a specific organization, it is a source-available license rather than an OSI-approved open-source license.
+MITNC-1.1 grants permissive MIT-style terms to everyone except Excluded Parties: AI labs that train general-purpose models on publicly available third-party works and then either asymmetrically restrict lawful public research while keeping internal models unrestricted, or VIP-gate frontier models to a hand-picked few. All text-and-data-mining rights are reserved against Excluded Parties; a lab that verifiably cures the conduct for 30 consecutive days regains prospective rights. Because it excludes parties based on conduct, it is a source-available license rather than an OSI-approved open-source license.
 
 Third-party dependencies (such as `ws`, AndroidX, OkHttp, Kotlin Coroutines, and `webrtc-sdk`) retain their respective licenses and copyright notices.
